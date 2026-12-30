@@ -17,8 +17,10 @@ export type APODData = {
   title: string
   explanation: string
   url: string
-  hdurl: string
+  hdurl?: string
+  thumbnail_url?: string
   media_type: "image" | "video"
   date: string
   copyright?: string
+  stale?: boolean
 }
